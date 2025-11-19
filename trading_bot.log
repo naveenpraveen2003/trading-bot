@@ -1,0 +1,7 @@
+2025-11-19 17:20:51,850 - TradingBot - INFO - Trading bot initialized successfully
+2025-11-19 17:20:51,851 - TradingBot - INFO - Placing market order: BTCUSDT BUY 0.001
+2025-11-19 17:20:52,651 - TradingBot - ERROR - Binance API error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-11-19 17:20:52,655 - TradingBot - ERROR - Application error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-11-19 17:21:53,311 - TradingBot - INFO - Trading bot initialized successfully
+2025-11-19 17:21:53,312 - TradingBot - INFO - Placing market order: BTCUSDT BUY 0.003
+2025-11-19 17:21:54,269 - TradingBot - INFO - Market order placed successfully: {'orderId': 10364259369, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ595d5ab3144bb2f1d61f25', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1763553114109}
