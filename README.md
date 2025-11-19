@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Binance Futures Trading Bot
 
 A professional trading bot for Binance Futures Testnet that executes market, limit, and stop-limit orders.
@@ -21,3 +22,7 @@ A professional trading bot for Binance Futures Testnet that executes market, lim
 
 ```bash
 pip install -r requirements.txt
+=======
+# trading-bot
+Binance Futures Trading Bot with REST API and WebSocket support
+>>>>>>> c76b02d1597c8c0ee31d0f854adf35e66c7c2772
